@@ -1,4 +1,4 @@
-@baseUrl = http://127.0.0.1:8000
+@baseUrl = https://examen-lp2-api.onrender.com
 
 ### 1. Login (obtener token)
 POST {{baseUrl}}/login
@@ -12,7 +12,7 @@ Content-Type: application/json
 ### 2. Multiplicar matrices (requiere token)
 POST {{baseUrl}}/multiplica
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhbHVtbm8xIiwiZXhwIjoxNzk3Mjc4MzY1fQ.2rwFXd6nEQCm7PlPVvNfEyu6VQFfoeOaItfl6BJAzdU
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhbHVtbm8xIiwiZXhwIjoxNzk3ODgyMTM2fQ.znFZkCSbbIVuzscwwopEKkl_yJBxeY1mk89tO9Q-69M
 
 {
   "matriz_a": [[1, 2], [3, 4]],
@@ -21,4 +21,4 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhbHVtbm8xI
 
 ### 3. Información del usuario (requiere token)
 GET {{baseUrl}}/credenciales
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhbHVtbm8xIiwiZXhwIjoxNzk3Mjc4MzY1fQ.2rwFXd6nEQCm7PlPVvNfEyu6VQFfoeOaItfl6BJAzdU
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhbHVtbm8xIiwiZXhwIjoxNzk3ODgyMTM2fQ.znFZkCSbbIVuzscwwopEKkl_yJBxeY1mk89tO9Q-69M
