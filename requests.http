@@ -1,0 +1,24 @@
+@baseUrl = http://127.0.0.1:8000
+
+### 1. Login (obtener token)
+POST {{baseUrl}}/login
+Content-Type: application/json
+
+{
+  "username": "alumno1",
+  "password": "password1"
+}
+
+### 2. Multiplicar matrices (requiere token)
+POST {{baseUrl}}/multiplica
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhbHVtbm8xIiwiZXhwIjoxNzk3Mjc4MzY1fQ.2rwFXd6nEQCm7PlPVvNfEyu6VQFfoeOaItfl6BJAzdU
+
+{
+  "matriz_a": [[1, 2], [3, 4]],
+  "matriz_b": [[5, 6], [7, 8]]
+}
+
+### 3. Información del usuario (requiere token)
+GET {{baseUrl}}/credenciales
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhbHVtbm8xIiwiZXhwIjoxNzk3Mjc4MzY1fQ.2rwFXd6nEQCm7PlPVvNfEyu6VQFfoeOaItfl6BJAzdU
